@@ -34,9 +34,9 @@ BibTeX entry for use in LATEX with \usepackage{url}:
 ## MATLAB Implementation
 
 We have implemented the proposed algorithm to demonstrate the efficiency of the approach. 
-The implementation is based on [MUP](https://bitbucket.org/oravec/mup/wiki/Home) toolbox and requires [YALMIP](http://users.isy.liu.se/johanl/yalmip/) toolbox and SDP solver (recommended SDP solvers are [MOSEK](https://www.mosek.com/) or [SeDuMi](http://sedumi.ie.lehigh.edu/)). We recommend to use [tbxManager](http://www.tbxmanager.com/) to download YALMIP and SeDuMi in comfortable way.
+The implementation is based on [MUP](https://github.com/oravec-juraj/mup/wiki) toolbox and requires [YALMIP](http://users.isy.liu.se/johanl/yalmip/) toolbox and SDP solver (recommended SDP solvers are [MOSEK](https://www.mosek.com/) or [SeDuMi](http://sedumi.ie.lehigh.edu/)). We recommend using [tbxManager](http://www.tbxmanager.com/) to download YALMIP and SeDuMi in a comfortable way.
 
-To run the numerical example of quasi-non-symmetric LMI-based robust MPC design download the package [rmpc_nonsym.zip](https://bitbucket.org/oravec/nonsym_lmi_rmpc/downloads/rmpc_nonsym.zip), extract the archive and set the path in MATLAB into the directory *rmpc_nonsym*. Then just type in MATLAB:
+To run the numerical example of quasi-non-symmetric LMI-based robust MPC design download the package [rmpc_nonsym.zip](https://github.com/oravec-juraj/nonsym_lmi_rmpc/releases), extract the archive and set the path in MATLAB into the directory *rmpc_nonsym*. Then just type in MATLAB:
 
 ```
 rmpc_nonsym demo
