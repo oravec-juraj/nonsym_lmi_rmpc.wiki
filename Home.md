@@ -26,7 +26,7 @@ BibTeX entry for use in LATEX with \usepackage{url}:
 
 > doi = {10.1016/j.ifacol.2017.08.1671},
 
->url = {https://bitbucket.org/oravec/nonsym_lmi_rmpc/},
+>url = {https://github.com/oravec-juraj/nonsym_lmi_rmpc},
 
 >}
 
