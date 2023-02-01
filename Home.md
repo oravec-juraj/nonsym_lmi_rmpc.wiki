@@ -2,7 +2,7 @@
 
 This repository provides the supports for the paper *Quasi-Non_Symmetric Input and Output Constraints in LMI-based Robust MPC* written by [Juraj Oravec](https://www.kirp.chtf.stuba.sk/~oravec/index.phtml?&show_id=3&part=1&lang=sk&person_id=306645&lang=en), [Michal Kvasnica](https://www.kirp.chtf.stuba.sk/~kvasnica/index.phtml?&show_id=3&part=1&lang=sk&person_id=406210&lang=en), and [Monika Bakošová](https://www.kirp.chtf.stuba.sk/index.php?menu=2&submenu=0&part=1&show_id=3&person_id=401609&lang=en). The [paper](http://www.sciencedirect.com/science/article/pii/S2405896317322772) was published at [IFAC World Congress 2017 in Toulouse, France](https://www.ifac2017.org/). 
 
-## Citation:##
+## Citation:
 
 When you use the results of our research, please use the citation: 
 
